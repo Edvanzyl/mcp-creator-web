@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP Creator — personal video upload tool for TikTok</title>
+<meta name="description" content="MCP Creator is a personal desktop tool that lets its owner upload their own videos to their own TikTok accounts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>MCP Creator</h1>
+<p class="sub">A personal desktop tool to upload my own videos to my own TikTok accounts.</p>
+
+<nav class="legal" aria-label="Legal">
+  <a href="terms.html">Terms of Service</a>
+  <a href="privacy.html">Privacy Policy</a>
+</nav>
+
+<h2>What it is</h2>
+<p>MCP Creator is a small desktop application, built and used by a single creator (<strong>Edvanzyl</strong>), that connects to the creator's own TikTok accounts through TikTok's official <strong>Login Kit</strong> and <strong>Content Posting API</strong>. It is not a public service and it is not offered to other users.</p>
+
+<h2>What it does</h2>
+<ul>
+  <li>Lets the creator sign in to their own TikTok accounts with TikTok's official authorization screen (OAuth with PKCE).</li>
+  <li>Uploads video files that the creator made and owns to those accounts, <strong>as private posts</strong> (visible only to the creator), so the creator can review them and decide in the TikTok app whether and when to make them public.</li>
+  <li>Shows the creator a preview of every upload and requires an explicit confirmation before anything is sent.</li>
+</ul>
+
+<h2>Permissions requested from TikTok</h2>
+<ul>
+  <li><code>user.info.basic</code> — to show which account is connected (display name and avatar).</li>
+  <li><code>video.upload</code> and <code>video.publish</code> — to send the creator's own videos to the creator's own account.</li>
+</ul>
+
+<h2>Your data</h2>
+<p>The application runs on the creator's own computer. Authorization tokens are stored encrypted on that computer only, and nothing is sent to any server other than TikTok. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions about this tool: <a href="https://github.com/Edvanzyl/mcp-creator-web/issues">github.com/Edvanzyl/mcp-creator-web/issues</a></p>
+
+<hr>
+
+<div lang="es">
+<h2>En español</h2>
+<p><strong>MCP Creator</strong> es una herramienta de escritorio personal, creada y usada por una sola persona (<strong>Edvanzyl</strong>), para subir sus propios videos a sus propias cuentas de TikTok mediante la <em>Login Kit</em> y la <em>Content Posting API</em> oficiales de TikTok. Los videos se suben <strong>en privado</strong> (solo visibles para el creador) y cada subida exige una vista previa y una confirmación explícita. No es un servicio público. Consulta los <a href="terms.html">Términos de Servicio</a> y la <a href="privacy.html">Política de Privacidad</a>.</p>
+</div>
+
+<footer>
+  <a href="terms.html">Terms of Service / Términos de Servicio</a>
+  <a href="privacy.html">Privacy Policy / Política de Privacidad</a>
+</footer>
+</body>
+</html>
